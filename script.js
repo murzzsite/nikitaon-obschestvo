@@ -103,7 +103,7 @@
     $('#n').textContent = n;
     $('#rangeBox').hidden = f === 'pack';
     $('#sum').textContent = rub(f === 'pack' ? 26000 : n * (f === 'group' ? 600 : 3000));
-    $('#sumNote').textContent = f === 'pack' ? 'за 10 индивидуальных занятий, 200a060000a0₽ за занятие вместо 300a000000a0₽'
+    $('#sumNote').textContent = f === 'pack' ? 'за 10 индивидуальных занятий, ' + rub(2600).replace(' ₽', '00a0₽') + ' за занятие вместо ' + rub(3000).replace(' ₽', '00a0₽') + ''
       : f === 'group' ? 'в месяц, 600 ₽ за место в мини-группе' : 'в месяц, 3 000 ₽ за индивидуальное занятие';
   };
   $$('[data-f]').forEach(b => b.addEventListener('click', () => { f = b.dataset.f; calc(); }));
