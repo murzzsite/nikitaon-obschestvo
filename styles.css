@@ -28,9 +28,10 @@ p{margin:0 0 1em;max-width:62ch}a{color:var(--green)}img{max-width:100%;display:
 .anim .step{position:absolute;left:20px;right:20px;top:calc(40svh + 70px);margin:0;opacity:0;visibility:hidden;transform:translateY(18px);transition:opacity .35s,transform .45s cubic-bezier(.22,1,.36,1),visibility .35s}
 .anim .step.is-on{opacity:1;visibility:visible;transform:none}
 @media(min-width:900px){
- #brain{height:70svh}
- .anim #brain{left:43%;width:55%;top:14svh;height:76svh}
- .anim .labels{left:43%;width:55%;height:76svh;top:14svh;right:auto}
+ #brain{height:40svh}
+ .step h1{font-size:min(4.3vw,60px)}
+ .anim #brain{left:46%;width:52%;top:14svh;height:76svh}
+ .anim .labels{left:46%;width:52%;height:76svh;top:14svh;right:auto}
  .labels span{font-size:15px;max-width:200px}
  .anim .step{left:max(20px,calc(50% - 570px));right:auto;width:min(40vw,500px);top:50%;translate:0 -45%}
 }
