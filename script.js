@@ -97,13 +97,13 @@
 
   /* расчёт */
   let f = 'group';
-  const count = $('#count'), rub = n => n.toLocaleString('ru-RU') + ' ₽';
+  const count = $('#count'), rub = n => n.toLocaleString('ru-RU') + ' ₽';
   const calc = () => {
     const n = +count.value;
     $('#n').textContent = n;
     $('#rangeBox').hidden = f === 'pack';
     $('#sum').textContent = rub(f === 'pack' ? 26000 : n * (f === 'group' ? 600 : 3000));
-    $('#sumNote').textContent = f === 'pack' ? 'за 10 индивидуальных занятий, ' + rub(2600).replace(' ₽', '00a0₽') + ' за занятие вместо ' + rub(3000).replace(' ₽', '00a0₽') + ''
+    $('#sumNote').textContent = f === 'pack' ? 'за 10 индивидуальных занятий, ' + rub(2600) + ' за занятие вместо ' + rub(3000) + ''
       : f === 'group' ? 'в месяц, 600 ₽ за место в мини-группе' : 'в месяц, 3 000 ₽ за индивидуальное занятие';
   };
   $$('[data-f]').forEach(b => b.addEventListener('click', () => { f = b.dataset.f; calc(); }));
